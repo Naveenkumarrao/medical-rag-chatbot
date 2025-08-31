@@ -1,0 +1,951 @@
+2025-08-23 21:24:07 root     INFO  - Logging configured successfully
+2025-08-23 21:24:07 root     INFO  - Starting Medical RAG Chatbot
+2025-08-23 21:24:07 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-23 21:24:07 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-23 21:24:08 root     INFO  - Initializing RAG pipeline...
+2025-08-23 21:24:08 root     INFO  - Loading knowledge base
+2025-08-23 21:24:08 root     INFO  - RAG pipeline started successfully
+2025-08-23 21:24:27 chromadb.telemetry.product.posthog INFO  - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-23 21:24:27 sentence_transformers.SentenceTransformer INFO  - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-23 21:26:10 root     INFO  - Logging configured successfully
+2025-08-23 21:26:10 root     INFO  - Starting Medical RAG Chatbot
+2025-08-23 21:26:10 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-23 21:26:10 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-23 21:26:10 root     INFO  - Initializing RAG pipeline...
+2025-08-23 21:26:10 root     INFO  - Loading knowledge base
+2025-08-23 21:26:10 root     INFO  - RAG pipeline started successfully
+2025-08-23 21:26:14 root     INFO  - Logging configured successfully
+2025-08-23 21:26:14 root     INFO  - Starting Medical RAG Chatbot
+2025-08-23 21:26:14 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-23 21:26:14 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-23 21:26:14 root     INFO  - Initializing RAG pipeline...
+2025-08-23 21:26:14 root     INFO  - Loading knowledge base
+2025-08-23 21:26:14 root     INFO  - RAG pipeline started successfully
+2025-08-23 21:27:36 root     INFO  - Logging configured successfully
+2025-08-23 21:27:36 root     INFO  - Starting Medical RAG Chatbot
+2025-08-23 21:27:36 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-23 21:27:36 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-23 21:27:36 root     ERROR - Application failed: No module named 'google.generativeai'
+2025-08-23 21:28:01 root     INFO  - Logging configured successfully
+2025-08-23 21:28:01 root     INFO  - Starting Medical RAG Chatbot
+2025-08-23 21:28:01 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-23 21:28:01 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-23 21:28:03 root     INFO  - Initializing RAG pipeline...
+2025-08-23 21:28:03 root     INFO  - Loading knowledge base
+2025-08-23 21:28:03 root     INFO  - RAG pipeline started successfully
+2025-08-23 21:28:20 chromadb.telemetry.product.posthog INFO  - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-23 21:28:21 sentence_transformers.SentenceTransformer INFO  - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-23 22:45:34 root     INFO  - Logging configured successfully
+2025-08-23 22:45:34 root     INFO  - Starting Medical RAG Chatbot
+2025-08-23 22:45:34 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-23 22:45:34 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-23 22:45:37 root     INFO  - Initializing RAG pipeline...
+2025-08-23 22:45:37 root     INFO  - Loading knowledge base
+2025-08-23 22:45:37 root     INFO  - RAG pipeline started successfully
+2025-08-23 22:45:58 chromadb.telemetry.product.posthog INFO  - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-23 22:45:59 sentence_transformers.SentenceTransformer INFO  - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-23 22:46:32 root     INFO  - Logging configured successfully
+2025-08-23 22:46:32 root     INFO  - Starting Medical RAG Chatbot
+2025-08-23 22:46:32 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-23 22:46:32 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-23 22:46:32 root     INFO  - Initializing RAG pipeline...
+2025-08-23 22:46:32 root     INFO  - Loading knowledge base
+2025-08-23 22:46:32 root     INFO  - RAG pipeline started successfully
+2025-08-23 22:46:32 sentence_transformers.SentenceTransformer INFO  - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-24 23:03:35 root     INFO  - Logging configured successfully
+2025-08-24 23:03:35 root     INFO  - Starting Medical RAG Chatbot
+2025-08-24 23:03:35 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-24 23:03:35 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-24 23:03:37 root     INFO  - Initializing RAG pipeline...
+2025-08-24 23:03:37 root     INFO  - Loading knowledge base
+2025-08-24 23:03:37 root     INFO  - RAG pipeline started successfully
+2025-08-24 23:04:26 chromadb.telemetry.product.posthog INFO  - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-24 23:04:27 sentence_transformers.SentenceTransformer INFO  - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-24 23:09:01 root     INFO  - Logging configured successfully
+2025-08-24 23:09:01 root     INFO  - Starting Medical RAG Chatbot
+2025-08-24 23:09:01 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-24 23:09:01 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-24 23:09:01 root     INFO  - Initializing RAG pipeline...
+2025-08-24 23:09:01 root     INFO  - Loading knowledge base
+2025-08-24 23:09:01 root     INFO  - RAG pipeline started successfully
+2025-08-24 23:09:13 root     INFO  - Logging configured successfully
+2025-08-24 23:09:13 root     INFO  - Starting Medical RAG Chatbot
+2025-08-24 23:09:13 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-24 23:09:13 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-24 23:09:13 root     INFO  - Initializing RAG pipeline...
+2025-08-24 23:09:13 root     INFO  - Loading knowledge base
+2025-08-24 23:09:13 root     INFO  - RAG pipeline started successfully
+2025-08-24 23:21:50 root     INFO  - Logging configured successfully
+2025-08-24 23:21:50 root     INFO  - Starting Medical RAG Chatbot
+2025-08-24 23:21:50 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-24 23:21:50 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-24 23:21:50 root     INFO  - Initializing RAG pipeline...
+2025-08-24 23:21:50 root     INFO  - Loading knowledge base
+2025-08-24 23:21:50 root     INFO  - RAG pipeline started successfully
+2025-08-24 23:22:10 root     INFO  - Logging configured successfully
+2025-08-24 23:22:10 root     INFO  - Starting Medical RAG Chatbot
+2025-08-24 23:22:10 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-24 23:22:10 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-24 23:22:10 root     INFO  - Initializing RAG pipeline...
+2025-08-24 23:22:10 root     INFO  - Loading knowledge base
+2025-08-24 23:22:10 root     INFO  - RAG pipeline started successfully
+2025-08-24 23:22:16 root     INFO  - Logging configured successfully
+2025-08-24 23:22:16 root     INFO  - Starting Medical RAG Chatbot
+2025-08-24 23:22:16 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-24 23:22:16 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-24 23:22:16 root     INFO  - Initializing RAG pipeline...
+2025-08-24 23:22:16 root     INFO  - Loading knowledge base
+2025-08-24 23:22:16 root     INFO  - RAG pipeline started successfully
+2025-08-25 09:34:27 root     INFO  - Logging configured successfully
+2025-08-25 09:34:27 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 09:34:27 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 09:34:27 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 09:34:28 root     INFO  - Initializing RAG pipeline...
+2025-08-25 09:34:28 root     INFO  - Loading knowledge base
+2025-08-25 09:34:28 root     INFO  - RAG pipeline started successfully
+2025-08-25 09:34:49 chromadb.telemetry.product.posthog INFO  - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-25 09:34:50 sentence_transformers.SentenceTransformer INFO  - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-25 09:35:18 root     INFO  - Logging configured successfully
+2025-08-25 09:35:18 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 09:35:18 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 09:35:18 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 09:35:18 root     INFO  - Initializing RAG pipeline...
+2025-08-25 09:35:18 root     INFO  - Loading knowledge base
+2025-08-25 09:35:18 root     INFO  - RAG pipeline started successfully
+2025-08-25 09:35:39 root     INFO  - Logging configured successfully
+2025-08-25 09:35:39 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 09:35:39 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 09:35:39 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 09:35:39 root     INFO  - Initializing RAG pipeline...
+2025-08-25 09:35:39 root     INFO  - Loading knowledge base
+2025-08-25 09:35:39 root     INFO  - RAG pipeline started successfully
+2025-08-25 09:43:25 root     INFO  - Logging configured successfully
+2025-08-25 09:43:25 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 09:43:25 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 09:43:25 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 09:43:27 root     INFO  - Initializing RAG pipeline...
+2025-08-25 09:43:27 root     INFO  - Loading knowledge base
+2025-08-25 09:43:27 root     INFO  - RAG pipeline started successfully
+2025-08-25 09:44:16 root     INFO  - Logging configured successfully
+2025-08-25 09:44:16 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 09:44:16 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 09:44:16 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 09:44:19 root     INFO  - Initializing RAG pipeline...
+2025-08-25 09:44:19 root     INFO  - Loading knowledge base
+2025-08-25 09:44:19 root     INFO  - RAG pipeline started successfully
+2025-08-25 09:44:53 root     INFO  - Logging configured successfully
+2025-08-25 09:44:53 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 09:44:53 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 09:44:53 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 09:44:54 root     INFO  - Initializing RAG pipeline...
+2025-08-25 09:44:54 root     INFO  - Loading knowledge base
+2025-08-25 09:44:54 root     INFO  - RAG pipeline started successfully
+2025-08-25 09:45:19 chromadb.telemetry.product.posthog INFO  - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-25 09:45:21 sentence_transformers.SentenceTransformer INFO  - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-25 09:50:27 root     INFO  - Logging configured successfully
+2025-08-25 09:50:27 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 09:50:27 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 09:50:27 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 09:50:27 root     INFO  - Initializing RAG pipeline...
+2025-08-25 09:50:27 root     INFO  - Loading knowledge base
+2025-08-25 09:50:27 root     INFO  - RAG pipeline started successfully
+2025-08-25 09:50:32 root     INFO  - Logging configured successfully
+2025-08-25 09:50:32 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 09:50:32 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 09:50:32 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 09:50:32 root     INFO  - Initializing RAG pipeline...
+2025-08-25 09:50:32 root     INFO  - Loading knowledge base
+2025-08-25 09:50:32 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:05:51 root     INFO  - Logging configured successfully
+2025-08-25 10:05:51 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:05:51 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:05:51 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:05:51 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:05:51 root     INFO  - Loading knowledge base
+2025-08-25 10:05:51 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:06:12 root     INFO  - Logging configured successfully
+2025-08-25 10:06:12 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:06:12 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:06:12 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:06:12 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:06:12 root     INFO  - Loading knowledge base
+2025-08-25 10:06:12 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:09:33 root     INFO  - Logging configured successfully
+2025-08-25 10:09:33 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:09:33 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:09:33 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:09:33 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:09:33 root     INFO  - Loading knowledge base
+2025-08-25 10:09:33 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:09:33 root     INFO  - Logging configured successfully
+2025-08-25 10:09:33 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:09:33 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:09:33 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:09:33 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:09:33 root     INFO  - Loading knowledge base
+2025-08-25 10:09:33 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:09:40 root     INFO  - Logging configured successfully
+2025-08-25 10:09:40 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:09:40 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:09:40 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:09:40 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:09:40 root     INFO  - Loading knowledge base
+2025-08-25 10:09:40 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:09:41 root     INFO  - Logging configured successfully
+2025-08-25 10:09:41 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:09:41 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:09:41 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:09:41 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:09:41 root     INFO  - Loading knowledge base
+2025-08-25 10:09:41 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:09:50 root     INFO  - Logging configured successfully
+2025-08-25 10:09:50 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:09:50 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:09:50 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:09:50 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:09:50 root     INFO  - Loading knowledge base
+2025-08-25 10:09:50 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:09:50 root     INFO  - Logging configured successfully
+2025-08-25 10:09:50 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:09:50 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:09:50 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:09:50 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:09:50 root     INFO  - Loading knowledge base
+2025-08-25 10:09:50 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:09:50 root     INFO  - Logging configured successfully
+2025-08-25 10:09:50 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:09:50 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:09:50 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:09:50 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:09:50 root     INFO  - Loading knowledge base
+2025-08-25 10:09:50 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:10:08 root     INFO  - Logging configured successfully
+2025-08-25 10:10:08 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:10:08 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:10:08 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:10:08 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:10:08 root     INFO  - Loading knowledge base
+2025-08-25 10:10:08 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:10:18 root     INFO  - Logging configured successfully
+2025-08-25 10:10:18 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:10:18 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:10:18 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:10:18 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:10:18 root     INFO  - Loading knowledge base
+2025-08-25 10:10:18 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:11:17 root     INFO  - Logging configured successfully
+2025-08-25 10:11:17 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:11:17 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:11:17 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:11:17 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:11:17 root     INFO  - Loading knowledge base
+2025-08-25 10:11:17 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:14:40 root     INFO  - Logging configured successfully
+2025-08-25 10:14:40 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:14:40 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:14:40 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:14:40 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:14:40 root     INFO  - Loading knowledge base
+2025-08-25 10:14:40 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:18:19 root     INFO  - Logging configured successfully
+2025-08-25 10:18:19 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:18:19 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:18:19 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:18:19 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:18:19 root     INFO  - Loading knowledge base
+2025-08-25 10:18:19 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:18:30 root     INFO  - Logging configured successfully
+2025-08-25 10:18:30 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:18:30 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:18:30 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:18:30 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:18:30 root     INFO  - Loading knowledge base
+2025-08-25 10:18:30 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:23:37 root     INFO  - Logging configured successfully
+2025-08-25 10:23:37 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:23:37 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:23:37 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:23:37 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:23:37 root     INFO  - Loading knowledge base
+2025-08-25 10:23:37 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:23:45 root     INFO  - Logging configured successfully
+2025-08-25 10:23:45 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:23:45 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:23:45 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:23:45 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:23:45 root     INFO  - Loading knowledge base
+2025-08-25 10:23:45 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:24:31 root     INFO  - Logging configured successfully
+2025-08-25 10:24:31 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:24:31 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:24:31 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:24:31 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:24:31 root     INFO  - Loading knowledge base
+2025-08-25 10:24:31 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:24:42 root     INFO  - Logging configured successfully
+2025-08-25 10:24:42 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:24:42 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:24:42 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:24:42 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:24:42 root     INFO  - Loading knowledge base
+2025-08-25 10:24:42 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:26:48 root     INFO  - Logging configured successfully
+2025-08-25 10:26:48 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:26:48 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:26:48 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:26:48 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:26:48 root     INFO  - Loading knowledge base
+2025-08-25 10:26:48 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:26:55 root     INFO  - Logging configured successfully
+2025-08-25 10:26:55 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:26:55 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:26:55 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:26:56 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:26:56 root     INFO  - Loading knowledge base
+2025-08-25 10:26:56 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:27:13 root     INFO  - Logging configured successfully
+2025-08-25 10:27:13 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:27:13 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:27:13 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:27:13 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:27:13 root     INFO  - Loading knowledge base
+2025-08-25 10:27:13 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:27:21 root     INFO  - Logging configured successfully
+2025-08-25 10:27:21 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:27:21 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:27:21 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:27:21 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:27:21 root     INFO  - Loading knowledge base
+2025-08-25 10:27:21 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:37:45 root     INFO  - Logging configured successfully
+2025-08-25 10:37:45 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:37:45 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:37:45 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:37:45 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:37:45 root     INFO  - Loading knowledge base
+2025-08-25 10:37:45 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:37:48 root     INFO  - Logging configured successfully
+2025-08-25 10:37:48 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:37:48 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:37:48 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:37:48 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:37:48 root     INFO  - Loading knowledge base
+2025-08-25 10:37:48 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:37:50 root     INFO  - Logging configured successfully
+2025-08-25 10:37:50 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:37:50 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:37:50 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:37:50 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:37:50 root     INFO  - Loading knowledge base
+2025-08-25 10:37:50 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:37:51 root     INFO  - Logging configured successfully
+2025-08-25 10:37:51 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:37:51 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:37:51 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:37:51 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:37:51 root     INFO  - Loading knowledge base
+2025-08-25 10:37:51 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:37:52 root     INFO  - Logging configured successfully
+2025-08-25 10:37:52 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:37:52 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:37:52 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:37:52 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:37:52 root     INFO  - Loading knowledge base
+2025-08-25 10:37:52 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:38:03 root     INFO  - Logging configured successfully
+2025-08-25 10:38:03 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:38:03 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:38:03 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:38:03 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:38:03 root     INFO  - Loading knowledge base
+2025-08-25 10:38:03 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:38:12 root     INFO  - Logging configured successfully
+2025-08-25 10:38:12 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:38:12 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:38:12 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:38:12 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:38:12 root     INFO  - Loading knowledge base
+2025-08-25 10:38:12 root     INFO  - RAG pipeline started successfully
+2025-08-25 10:39:54 root     INFO  - Logging configured successfully
+2025-08-25 10:39:54 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 10:39:54 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 10:39:54 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 10:39:54 root     INFO  - Initializing RAG pipeline...
+2025-08-25 10:39:54 root     INFO  - Loading knowledge base
+2025-08-25 10:39:54 root     INFO  - RAG pipeline started successfully
+2025-08-25 11:10:38 root     INFO  - Logging configured successfully
+2025-08-25 11:10:38 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 11:10:38 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 11:10:38 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 11:10:40 root     INFO  - Initializing RAG pipeline...
+2025-08-25 11:10:40 root     INFO  - Loading knowledge base
+2025-08-25 11:10:40 root     INFO  - RAG pipeline started successfully
+2025-08-25 11:10:57 chromadb.telemetry.product.posthog INFO  - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-25 11:10:58 sentence_transformers.SentenceTransformer INFO  - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-25 11:11:31 root     INFO  - Logging configured successfully
+2025-08-25 11:11:31 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 11:11:31 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 11:11:31 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 11:11:31 root     INFO  - Initializing RAG pipeline...
+2025-08-25 11:11:31 root     INFO  - Loading knowledge base
+2025-08-25 11:11:31 root     INFO  - RAG pipeline started successfully
+2025-08-25 11:12:26 root     INFO  - Logging configured successfully
+2025-08-25 11:12:26 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 11:12:26 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 11:12:26 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 11:12:27 root     INFO  - Initializing RAG pipeline...
+2025-08-25 11:12:27 root     INFO  - Loading knowledge base
+2025-08-25 11:12:27 root     INFO  - RAG pipeline started successfully
+2025-08-25 11:12:43 chromadb.telemetry.product.posthog INFO  - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-25 11:12:44 sentence_transformers.SentenceTransformer INFO  - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-25 11:13:05 root     INFO  - Logging configured successfully
+2025-08-25 11:13:05 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 11:13:05 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 11:13:05 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 11:13:05 root     INFO  - Initializing RAG pipeline...
+2025-08-25 11:13:05 root     INFO  - Loading knowledge base
+2025-08-25 11:13:05 root     INFO  - RAG pipeline started successfully
+2025-08-25 11:13:20 root     INFO  - Logging configured successfully
+2025-08-25 11:13:20 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 11:13:20 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 11:13:20 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 11:13:20 root     INFO  - Initializing RAG pipeline...
+2025-08-25 11:13:20 root     INFO  - Loading knowledge base
+2025-08-25 11:13:20 root     INFO  - RAG pipeline started successfully
+2025-08-25 11:18:54 root     INFO  - Logging configured successfully
+2025-08-25 11:18:54 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 11:18:54 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 11:18:54 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 11:18:54 root     INFO  - Initializing RAG pipeline...
+2025-08-25 11:18:54 root     INFO  - Loading knowledge base
+2025-08-25 11:18:54 root     INFO  - RAG pipeline started successfully
+2025-08-25 11:19:00 root     INFO  - Logging configured successfully
+2025-08-25 11:19:00 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 11:19:00 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 11:19:00 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 11:19:00 root     INFO  - Initializing RAG pipeline...
+2025-08-25 11:19:00 root     INFO  - Loading knowledge base
+2025-08-25 11:19:00 root     INFO  - RAG pipeline started successfully
+2025-08-25 11:19:31 root     INFO  - Logging configured successfully
+2025-08-25 11:19:31 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 11:19:31 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 11:19:31 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 11:19:31 root     INFO  - Initializing RAG pipeline...
+2025-08-25 11:19:31 root     INFO  - Loading knowledge base
+2025-08-25 11:19:31 root     INFO  - RAG pipeline started successfully
+2025-08-25 11:24:24 root     INFO  - Logging configured successfully
+2025-08-25 11:24:24 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 11:24:24 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 11:24:24 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 11:24:25 root     INFO  - Initializing RAG pipeline...
+2025-08-25 11:24:25 root     INFO  - Loading knowledge base
+2025-08-25 11:24:25 root     INFO  - RAG pipeline started successfully
+2025-08-25 11:24:39 chromadb.telemetry.product.posthog INFO  - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-25 11:24:40 sentence_transformers.SentenceTransformer INFO  - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-25 11:25:08 root     INFO  - Logging configured successfully
+2025-08-25 11:25:08 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 11:25:08 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 11:25:08 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 11:25:08 root     INFO  - Initializing RAG pipeline...
+2025-08-25 11:25:08 root     INFO  - Loading knowledge base
+2025-08-25 11:25:08 root     INFO  - RAG pipeline started successfully
+2025-08-25 11:25:37 root     INFO  - Logging configured successfully
+2025-08-25 11:25:37 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 11:25:37 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 11:25:37 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 11:25:38 root     INFO  - Initializing RAG pipeline...
+2025-08-25 11:25:38 root     INFO  - Loading knowledge base
+2025-08-25 11:25:38 root     INFO  - RAG pipeline started successfully
+2025-08-25 12:34:53 root     INFO  - Logging configured successfully
+2025-08-25 12:34:53 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 12:34:53 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 12:34:53 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 12:34:54 root     INFO  - Initializing RAG pipeline...
+2025-08-25 12:34:54 root     INFO  - Loading knowledge base
+2025-08-25 12:34:54 root     INFO  - RAG pipeline started successfully
+2025-08-25 12:35:07 chromadb.telemetry.product.posthog INFO  - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-25 12:35:07 sentence_transformers.SentenceTransformer INFO  - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-25 15:14:35 root     INFO  - Logging configured successfully
+2025-08-25 15:14:35 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 15:14:35 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 15:14:35 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 15:14:35 root     INFO  - Initializing RAG pipeline...
+2025-08-25 15:14:35 root     INFO  - Loading knowledge base
+2025-08-25 15:14:35 root     INFO  - RAG pipeline started successfully
+2025-08-25 15:43:53 root     INFO  - Logging configured successfully
+2025-08-25 15:43:53 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 15:43:53 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 15:43:53 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 15:43:56 root     INFO  - Initializing RAG pipeline...
+2025-08-25 15:43:56 root     INFO  - Loading knowledge base
+2025-08-25 15:43:56 root     INFO  - RAG pipeline started successfully
+2025-08-25 15:44:44 chromadb.telemetry.product.posthog INFO  - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-25 15:44:46 urllib3.connectionpool WARNING - Retrying (Retry(total=1, connect=1, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019E50CC9FD0>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+2025-08-25 15:44:46 urllib3.connectionpool WARNING - Retrying (Retry(total=0, connect=0, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019E50A38E10>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+2025-08-25 15:44:46 sentence_transformers.SentenceTransformer INFO  - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-25 15:44:46 backoff  INFO  - Backing off send_request(...) for 0.2s (requests.exceptions.ConnectionError: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Max retries exceeded with url: /batch/ (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019E50A39090>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")))
+2025-08-25 15:44:46 urllib3.connectionpool WARNING - Retrying (Retry(total=1, connect=1, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019E50A39310>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+2025-08-25 15:44:46 urllib3.connectionpool WARNING - Retrying (Retry(total=0, connect=0, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019E50A3B110>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+2025-08-25 15:44:46 backoff  INFO  - Backing off send_request(...) for 0.9s (requests.exceptions.ConnectionError: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Max retries exceeded with url: /batch/ (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019E50A94910>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")))
+2025-08-25 15:44:47 urllib3.connectionpool WARNING - Retrying (Retry(total=1, connect=1, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019E50A38690>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+2025-08-25 15:44:47 urllib3.connectionpool WARNING - Retrying (Retry(total=0, connect=0, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019E50A38E10>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+2025-08-25 15:44:47 backoff  INFO  - Backing off send_request(...) for 0.8s (requests.exceptions.ConnectionError: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Max retries exceeded with url: /batch/ (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019E50A39090>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")))
+2025-08-25 15:44:48 urllib3.connectionpool WARNING - Retrying (Retry(total=1, connect=1, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019E50A391D0>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+2025-08-25 15:44:48 urllib3.connectionpool WARNING - Retrying (Retry(total=0, connect=0, read=2, redirect=None, status=None)) after connection broken by 'NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019E50A387D0>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")': /batch/
+2025-08-25 15:44:49 backoff  ERROR - Giving up send_request(...) after 4 tries (requests.exceptions.ConnectionError: HTTPSConnectionPool(host='us.i.posthog.com', port=443): Max retries exceeded with url: /batch/ (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x0000019E50A94F50>: Failed to resolve 'us.i.posthog.com' ([Errno 11001] getaddrinfo failed)")))
+2025-08-25 15:45:20 root     INFO  - Logging configured successfully
+2025-08-25 15:45:20 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 15:45:20 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 15:45:20 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 15:45:21 root     INFO  - Initializing RAG pipeline...
+2025-08-25 15:45:21 root     INFO  - Loading knowledge base
+2025-08-25 15:45:21 root     INFO  - RAG pipeline started successfully
+2025-08-25 15:45:36 chromadb.telemetry.product.posthog INFO  - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-25 15:45:36 sentence_transformers.SentenceTransformer INFO  - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-25 15:46:08 root     INFO  - Logging configured successfully
+2025-08-25 15:46:08 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 15:46:08 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 15:46:08 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 15:46:08 root     INFO  - Initializing RAG pipeline...
+2025-08-25 15:46:08 root     INFO  - Loading knowledge base
+2025-08-25 15:46:08 root     INFO  - RAG pipeline started successfully
+2025-08-25 15:48:48 root     INFO  - Logging configured successfully
+2025-08-25 15:48:48 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 15:48:48 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 15:48:48 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 15:48:48 root     INFO  - Initializing RAG pipeline...
+2025-08-25 15:48:48 root     INFO  - Loading knowledge base
+2025-08-25 15:48:48 root     INFO  - RAG pipeline started successfully
+2025-08-25 16:49:32 root     INFO  - Logging configured successfully
+2025-08-25 16:49:32 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 16:49:32 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 16:49:35 root     INFO  - Logging configured successfully
+2025-08-25 16:49:35 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 16:49:35 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 16:49:35 root     INFO  - Initializing RAG pipeline...
+2025-08-25 16:49:35 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 16:49:35 root     INFO  - Loading knowledge base
+2025-08-25 16:49:35 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 16:49:35 root     INFO  - RAG pipeline started successfully
+2025-08-25 16:49:35 root     INFO  - Initializing RAG pipeline...
+2025-08-25 16:49:35 root     INFO  - Loading knowledge base
+2025-08-25 16:49:35 root     INFO  - RAG pipeline started successfully
+2025-08-25 16:49:36 root     INFO  - Logging configured successfully
+2025-08-25 16:49:36 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 16:49:36 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 16:49:37 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 16:49:37 root     INFO  - Initializing RAG pipeline...
+2025-08-25 16:49:37 root     INFO  - Loading knowledge base
+2025-08-25 16:49:37 root     INFO  - RAG pipeline started successfully
+2025-08-25 16:49:37 root     INFO  - Logging configured successfully
+2025-08-25 16:49:37 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 16:49:37 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 16:49:37 root     INFO  - Logging configured successfully
+2025-08-25 16:49:37 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 16:49:37 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 16:49:37 root     INFO  - Initializing RAG pipeline...
+2025-08-25 16:49:37 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 16:49:37 root     INFO  - Loading knowledge base
+2025-08-25 16:49:37 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 16:49:37 root     INFO  - RAG pipeline started successfully
+2025-08-25 16:49:37 root     INFO  - Initializing RAG pipeline...
+2025-08-25 16:49:37 root     INFO  - Loading knowledge base
+2025-08-25 16:49:37 root     INFO  - RAG pipeline started successfully
+2025-08-25 16:49:46 root     INFO  - Logging configured successfully
+2025-08-25 16:49:46 root     INFO  - Starting Medical RAG Chatbot
+2025-08-25 16:49:46 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-25 16:49:46 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-25 16:49:46 root     INFO  - Initializing RAG pipeline...
+2025-08-25 16:49:46 root     INFO  - Loading knowledge base
+2025-08-25 16:49:46 root     INFO  - RAG pipeline started successfully
+2025-08-26 10:22:15 root     INFO  - Logging configured successfully
+2025-08-26 10:22:15 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 10:22:15 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 10:22:15 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 10:22:20 root     ERROR - Application failed: cannot import name 'run_rag' from 'src.rag_pipeline' (E:\Final Project\medical-rag-chatbot\src\rag_pipeline.py)
+2025-08-26 10:23:08 chromadb.telemetry.product.posthog INFO  - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-26 10:23:10 sentence_transformers.SentenceTransformer INFO  - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-26 10:23:39 root     INFO  - Logging configured successfully
+2025-08-26 10:23:39 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 10:23:39 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 10:23:39 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 10:23:39 root     ERROR - Application failed: cannot import name 'run_rag' from 'src.rag_pipeline' (E:\Final Project\medical-rag-chatbot\src\rag_pipeline.py)
+2025-08-26 10:24:44 root     INFO  - Logging configured successfully
+2025-08-26 10:24:44 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 10:24:44 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 10:24:44 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 10:24:47 root     INFO  - Initializing RAG pipeline...
+2025-08-26 10:24:47 root     INFO  - Loading knowledge base
+2025-08-26 10:24:47 root     INFO  - RAG pipeline started successfully
+2025-08-26 10:25:02 chromadb.telemetry.product.posthog INFO  - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-26 10:25:03 sentence_transformers.SentenceTransformer INFO  - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-26 10:25:54 root     INFO  - Logging configured successfully
+2025-08-26 10:25:54 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 10:25:54 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 10:25:54 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 10:25:54 root     INFO  - Initializing RAG pipeline...
+2025-08-26 10:25:54 root     INFO  - Loading knowledge base
+2025-08-26 10:25:54 root     INFO  - RAG pipeline started successfully
+2025-08-26 10:26:30 root     INFO  - Logging configured successfully
+2025-08-26 10:26:30 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 10:26:30 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 10:26:30 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 10:26:30 root     INFO  - Initializing RAG pipeline...
+2025-08-26 10:26:30 root     INFO  - Loading knowledge base
+2025-08-26 10:26:30 root     INFO  - RAG pipeline started successfully
+2025-08-26 10:26:49 root     INFO  - Logging configured successfully
+2025-08-26 10:26:49 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 10:26:49 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 10:26:49 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 10:26:49 root     INFO  - Initializing RAG pipeline...
+2025-08-26 10:26:49 root     INFO  - Loading knowledge base
+2025-08-26 10:26:49 root     INFO  - RAG pipeline started successfully
+2025-08-26 10:26:55 root     INFO  - Logging configured successfully
+2025-08-26 10:26:55 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 10:26:55 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 10:26:55 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 10:26:55 root     INFO  - Initializing RAG pipeline...
+2025-08-26 10:26:55 root     INFO  - Loading knowledge base
+2025-08-26 10:26:55 root     INFO  - RAG pipeline started successfully
+2025-08-26 10:27:19 root     INFO  - Logging configured successfully
+2025-08-26 10:27:19 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 10:27:19 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 10:27:19 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 10:27:19 root     INFO  - Initializing RAG pipeline...
+2025-08-26 10:27:19 root     INFO  - Loading knowledge base
+2025-08-26 10:27:19 root     INFO  - RAG pipeline started successfully
+2025-08-26 10:29:19 root     INFO  - Logging configured successfully
+2025-08-26 10:29:19 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 10:29:19 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 10:29:19 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 10:29:19 root     INFO  - Initializing RAG pipeline...
+2025-08-26 10:29:19 root     INFO  - Loading knowledge base
+2025-08-26 10:29:19 root     INFO  - RAG pipeline started successfully
+2025-08-26 10:39:22 root     INFO  - Logging configured successfully
+2025-08-26 10:39:22 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 10:39:22 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 10:39:22 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 10:39:23 root     ERROR - Application failed: cannot import name 'run_rag' from 'src.rag_pipeline' (E:\Final Project\medical-rag-chatbot\src\rag_pipeline.py)
+2025-08-26 10:39:35 root     INFO  - Logging configured successfully
+2025-08-26 10:39:35 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 10:39:35 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 10:39:35 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 10:39:35 root     INFO  - Initializing RAG pipeline...
+2025-08-26 10:39:35 root     INFO  - Loading knowledge base
+2025-08-26 10:39:35 root     INFO  - RAG pipeline started successfully
+2025-08-26 11:04:47 root     INFO  - Logging configured successfully
+2025-08-26 11:04:47 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 11:04:47 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 11:04:47 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 11:04:49 root     INFO  - Initializing RAG pipeline...
+2025-08-26 11:04:49 root     INFO  - Loading knowledge base
+2025-08-26 11:04:49 root     INFO  - RAG pipeline started successfully
+2025-08-26 11:06:20 root     INFO  - Logging configured successfully
+2025-08-26 11:06:20 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 11:06:20 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 11:06:20 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 11:06:20 root     INFO  - Initializing RAG pipeline...
+2025-08-26 11:06:20 root     INFO  - Loading knowledge base
+2025-08-26 11:06:20 root     INFO  - RAG pipeline started successfully
+2025-08-26 11:06:20 chromadb.telemetry.product.posthog INFO  - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-26 11:06:21 sentence_transformers.SentenceTransformer INFO  - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-26 11:30:02 root     INFO  - Logging configured successfully
+2025-08-26 11:30:02 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 11:30:02 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 11:30:02 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 11:30:06 root     INFO  - Initializing LangChain RAG pipeline...
+2025-08-26 11:30:06 root     ERROR - LangChain RAG pipeline failed: "GeminiLLM" object has no field "api_key"
+2025-08-26 11:30:24 chromadb.telemetry.product.posthog INFO  - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-26 11:30:25 sentence_transformers.SentenceTransformer INFO  - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-26 11:30:46 root     INFO  - Logging configured successfully
+2025-08-26 11:30:46 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 11:30:46 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 11:30:46 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 11:30:46 root     INFO  - Initializing LangChain RAG pipeline...
+2025-08-26 11:30:46 root     ERROR - LangChain RAG pipeline failed: "GeminiLLM" object has no field "api_key"
+2025-08-26 11:31:04 root     INFO  - Logging configured successfully
+2025-08-26 11:31:04 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 11:31:04 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 11:31:04 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 11:31:04 root     INFO  - Initializing LangChain RAG pipeline...
+2025-08-26 11:31:04 root     ERROR - LangChain RAG pipeline failed: "GeminiLLM" object has no field "api_key"
+2025-08-26 11:31:04 root     ERROR - Error generating answer: "GeminiLLM" object has no field "api_key"
+2025-08-26 11:43:19 root     INFO  - Logging configured successfully
+2025-08-26 11:43:19 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 11:43:19 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 11:43:19 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 11:43:19 root     INFO  - Initializing LangChain RAG pipeline...
+2025-08-26 11:43:19 root     WARNING - Could not initialize GeminiLLM, using simple version: "GeminiLLM" object has no field "api_key"
+2025-08-26 11:43:19 root     INFO  - LangChain RAG pipeline started successfully
+2025-08-26 11:56:30 root     INFO  - Logging configured successfully
+2025-08-26 11:56:30 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 11:56:30 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 11:56:30 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 11:56:30 root     INFO  - Initializing RAG pipeline...
+2025-08-26 11:56:30 root     INFO  - Loading knowledge base
+2025-08-26 11:56:30 root     INFO  - RAG pipeline started successfully
+2025-08-26 11:56:41 root     INFO  - Logging configured successfully
+2025-08-26 11:56:41 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 11:56:41 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 11:56:41 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 11:56:41 root     INFO  - Initializing RAG pipeline...
+2025-08-26 11:56:41 root     INFO  - Loading knowledge base
+2025-08-26 11:56:41 root     INFO  - RAG pipeline started successfully
+2025-08-26 11:57:01 root     INFO  - Logging configured successfully
+2025-08-26 11:57:01 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 11:57:01 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 11:57:01 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 11:57:01 root     INFO  - Initializing RAG pipeline...
+2025-08-26 11:57:01 root     INFO  - Loading knowledge base
+2025-08-26 11:57:01 root     INFO  - RAG pipeline started successfully
+2025-08-26 11:57:23 root     INFO  - Logging configured successfully
+2025-08-26 11:57:23 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 11:57:23 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 11:57:23 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 11:57:23 root     INFO  - Initializing RAG pipeline...
+2025-08-26 11:57:23 root     INFO  - Loading knowledge base
+2025-08-26 11:57:23 root     INFO  - RAG pipeline started successfully
+2025-08-26 11:57:35 root     INFO  - Logging configured successfully
+2025-08-26 11:57:35 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 11:57:35 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 11:57:35 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 11:57:35 root     INFO  - Initializing RAG pipeline...
+2025-08-26 11:57:35 root     INFO  - Loading knowledge base
+2025-08-26 11:57:35 root     INFO  - RAG pipeline started successfully
+2025-08-26 11:58:00 root     INFO  - Logging configured successfully
+2025-08-26 11:58:00 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 11:58:00 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 11:58:00 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 11:58:00 root     INFO  - Initializing RAG pipeline...
+2025-08-26 11:58:00 root     INFO  - Loading knowledge base
+2025-08-26 11:58:00 root     INFO  - RAG pipeline started successfully
+2025-08-26 11:58:00 root     INFO  - Logging configured successfully
+2025-08-26 11:58:00 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 11:58:00 root     INFO  - Logging configured successfully
+2025-08-26 11:58:00 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 11:58:00 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 11:58:00 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 11:58:00 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 11:58:00 root     INFO  - Initializing RAG pipeline...
+2025-08-26 11:58:00 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 11:58:00 root     INFO  - Loading knowledge base
+2025-08-26 11:58:00 root     INFO  - Initializing RAG pipeline...
+2025-08-26 11:58:00 root     INFO  - RAG pipeline started successfully
+2025-08-26 11:58:00 root     INFO  - Loading knowledge base
+2025-08-26 11:58:00 root     INFO  - RAG pipeline started successfully
+2025-08-26 11:58:21 root     INFO  - Logging configured successfully
+2025-08-26 11:58:21 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 11:58:21 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 11:58:21 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 11:58:21 root     INFO  - Initializing RAG pipeline...
+2025-08-26 11:58:21 root     INFO  - Loading knowledge base
+2025-08-26 11:58:21 root     INFO  - RAG pipeline started successfully
+2025-08-26 11:58:45 root     INFO  - Logging configured successfully
+2025-08-26 11:58:45 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 11:58:45 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 11:58:45 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 11:58:45 root     INFO  - Initializing RAG pipeline...
+2025-08-26 11:58:45 root     INFO  - Loading knowledge base
+2025-08-26 11:58:45 root     INFO  - RAG pipeline started successfully
+2025-08-26 11:58:49 root     INFO  - Logging configured successfully
+2025-08-26 11:58:49 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 11:58:49 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 11:58:49 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 11:58:49 root     INFO  - Initializing RAG pipeline...
+2025-08-26 11:58:49 root     INFO  - Loading knowledge base
+2025-08-26 11:58:49 root     INFO  - RAG pipeline started successfully
+2025-08-26 12:05:18 root     INFO  - Logging configured successfully
+2025-08-26 12:05:18 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 12:05:18 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 12:05:18 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 12:05:20 root     INFO  - Initializing RAG pipeline...
+2025-08-26 12:05:20 root     INFO  - Loading knowledge base
+2025-08-26 12:05:20 root     INFO  - RAG pipeline started successfully
+2025-08-26 12:05:32 chromadb.telemetry.product.posthog INFO  - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-26 12:05:33 sentence_transformers.SentenceTransformer INFO  - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-26 12:05:54 root     INFO  - Logging configured successfully
+2025-08-26 12:05:54 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 12:05:54 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 12:05:54 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 12:05:54 root     INFO  - Initializing RAG pipeline...
+2025-08-26 12:05:54 root     INFO  - Loading knowledge base
+2025-08-26 12:05:54 root     INFO  - RAG pipeline started successfully
+2025-08-26 12:06:39 root     INFO  - Logging configured successfully
+2025-08-26 12:06:39 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 12:06:39 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 12:06:39 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 12:06:39 root     INFO  - Initializing RAG pipeline...
+2025-08-26 12:06:39 root     INFO  - Loading knowledge base
+2025-08-26 12:06:39 root     INFO  - RAG pipeline started successfully
+2025-08-26 12:07:23 root     INFO  - Logging configured successfully
+2025-08-26 12:07:23 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 12:07:23 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 12:07:23 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 12:07:23 root     INFO  - Initializing RAG pipeline...
+2025-08-26 12:07:23 root     INFO  - Loading knowledge base
+2025-08-26 12:07:23 root     INFO  - RAG pipeline started successfully
+2025-08-26 12:07:52 root     INFO  - Logging configured successfully
+2025-08-26 12:07:52 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 12:07:52 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 12:07:52 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 12:07:52 root     INFO  - Initializing RAG pipeline...
+2025-08-26 12:07:52 root     INFO  - Loading knowledge base
+2025-08-26 12:07:52 root     INFO  - RAG pipeline started successfully
+2025-08-26 12:08:02 root     INFO  - Logging configured successfully
+2025-08-26 12:08:02 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 12:08:02 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 12:08:02 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 12:08:02 root     INFO  - Initializing RAG pipeline...
+2025-08-26 12:08:02 root     INFO  - Loading knowledge base
+2025-08-26 12:08:02 root     INFO  - RAG pipeline started successfully
+2025-08-26 12:08:10 root     INFO  - Logging configured successfully
+2025-08-26 12:08:10 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 12:08:10 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 12:08:10 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 12:08:10 root     INFO  - Initializing RAG pipeline...
+2025-08-26 12:08:10 root     INFO  - Loading knowledge base
+2025-08-26 12:08:10 root     INFO  - RAG pipeline started successfully
+2025-08-26 12:08:12 root     INFO  - Logging configured successfully
+2025-08-26 12:08:12 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 12:08:12 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 12:08:12 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 12:08:12 root     INFO  - Initializing RAG pipeline...
+2025-08-26 12:08:12 root     INFO  - Loading knowledge base
+2025-08-26 12:08:12 root     INFO  - RAG pipeline started successfully
+2025-08-26 12:08:20 root     INFO  - Logging configured successfully
+2025-08-26 12:08:20 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 12:08:20 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 12:08:20 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 12:08:20 root     INFO  - Initializing RAG pipeline...
+2025-08-26 12:08:20 root     INFO  - Loading knowledge base
+2025-08-26 12:08:20 root     INFO  - RAG pipeline started successfully
+2025-08-26 12:08:34 root     INFO  - Logging configured successfully
+2025-08-26 12:08:34 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 12:08:34 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 12:08:34 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 12:08:34 root     INFO  - Initializing RAG pipeline...
+2025-08-26 12:08:34 root     INFO  - Loading knowledge base
+2025-08-26 12:08:34 root     INFO  - RAG pipeline started successfully
+2025-08-26 12:12:46 root     INFO  - Logging configured successfully
+2025-08-26 12:12:46 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 12:12:46 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 12:12:46 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 12:12:47 root     INFO  - Initializing RAG pipeline...
+2025-08-26 12:12:47 root     INFO  - Loading knowledge base
+2025-08-26 12:12:47 root     INFO  - RAG pipeline started successfully
+2025-08-26 14:49:24 root     INFO  - Logging configured successfully
+2025-08-26 14:49:24 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 14:49:24 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 14:49:24 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 14:49:26 root     INFO  - Initializing RAG pipeline...
+2025-08-26 14:49:26 root     INFO  - Loading knowledge base
+2025-08-26 14:49:26 root     INFO  - RAG pipeline started successfully
+2025-08-26 14:50:15 chromadb.telemetry.product.posthog INFO  - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-26 14:50:16 sentence_transformers.SentenceTransformer INFO  - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
+2025-08-26 15:12:58 root     INFO  - Logging configured successfully
+2025-08-26 15:12:58 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 15:12:58 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 15:12:58 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 15:12:58 root     INFO  - Initializing RAG pipeline...
+2025-08-26 15:12:58 root     INFO  - Loading knowledge base
+2025-08-26 15:12:58 root     INFO  - RAG pipeline started successfully
+2025-08-26 15:13:43 root     INFO  - Logging configured successfully
+2025-08-26 15:13:43 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 15:13:43 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 15:13:43 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 15:13:43 root     INFO  - Initializing RAG pipeline...
+2025-08-26 15:13:43 root     INFO  - Loading knowledge base
+2025-08-26 15:13:43 root     INFO  - RAG pipeline started successfully
+2025-08-26 15:15:53 root     INFO  - Logging configured successfully
+2025-08-26 15:15:53 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 15:15:53 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 15:15:53 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 15:15:53 root     INFO  - Initializing RAG pipeline...
+2025-08-26 15:15:53 root     INFO  - Loading knowledge base
+2025-08-26 15:15:53 root     INFO  - RAG pipeline started successfully
+2025-08-26 15:16:28 root     INFO  - Logging configured successfully
+2025-08-26 15:16:28 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 15:16:28 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 15:16:28 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 15:16:28 root     INFO  - Initializing RAG pipeline...
+2025-08-26 15:16:28 root     INFO  - Loading knowledge base
+2025-08-26 15:16:28 root     INFO  - RAG pipeline started successfully
+2025-08-26 15:16:44 root     INFO  - Logging configured successfully
+2025-08-26 15:16:44 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 15:16:44 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 15:16:44 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 15:16:44 root     INFO  - Initializing RAG pipeline...
+2025-08-26 15:16:44 root     INFO  - Loading knowledge base
+2025-08-26 15:16:44 root     INFO  - RAG pipeline started successfully
+2025-08-26 15:17:12 root     INFO  - Logging configured successfully
+2025-08-26 15:17:12 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 15:17:12 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 15:17:12 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 15:17:12 root     INFO  - Initializing RAG pipeline...
+2025-08-26 15:17:12 root     INFO  - Loading knowledge base
+2025-08-26 15:17:12 root     INFO  - RAG pipeline started successfully
+2025-08-26 15:17:26 root     INFO  - Logging configured successfully
+2025-08-26 15:17:26 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 15:17:26 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 15:17:26 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 15:17:26 root     INFO  - Initializing RAG pipeline...
+2025-08-26 15:17:26 root     INFO  - Loading knowledge base
+2025-08-26 15:17:26 root     INFO  - RAG pipeline started successfully
+2025-08-26 15:17:41 root     INFO  - Logging configured successfully
+2025-08-26 15:17:41 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 15:17:41 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 15:17:41 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 15:17:41 root     INFO  - Initializing RAG pipeline...
+2025-08-26 15:17:41 root     INFO  - Loading knowledge base
+2025-08-26 15:17:41 root     INFO  - RAG pipeline started successfully
+2025-08-26 15:18:02 root     INFO  - Logging configured successfully
+2025-08-26 15:18:02 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 15:18:02 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 15:18:02 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 15:18:02 root     INFO  - Initializing RAG pipeline...
+2025-08-26 15:18:02 root     INFO  - Loading knowledge base
+2025-08-26 15:18:02 root     INFO  - RAG pipeline started successfully
+2025-08-26 15:18:20 root     INFO  - Logging configured successfully
+2025-08-26 15:18:20 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 15:18:20 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 15:18:20 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 15:18:20 root     INFO  - Initializing RAG pipeline...
+2025-08-26 15:18:20 root     INFO  - Loading knowledge base
+2025-08-26 15:18:20 root     INFO  - RAG pipeline started successfully
+2025-08-26 15:18:23 root     INFO  - Logging configured successfully
+2025-08-26 15:18:23 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 15:18:23 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 15:18:23 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 15:18:23 root     INFO  - Initializing RAG pipeline...
+2025-08-26 15:18:23 root     INFO  - Loading knowledge base
+2025-08-26 15:18:23 root     INFO  - RAG pipeline started successfully
+2025-08-26 15:19:12 root     INFO  - Logging configured successfully
+2025-08-26 15:19:12 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 15:19:12 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 15:19:12 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 15:19:12 root     INFO  - Initializing RAG pipeline...
+2025-08-26 15:19:12 root     INFO  - Loading knowledge base
+2025-08-26 15:19:12 root     INFO  - RAG pipeline started successfully
+2025-08-26 15:19:15 root     INFO  - Logging configured successfully
+2025-08-26 15:19:15 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 15:19:15 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 15:19:15 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 15:19:15 root     INFO  - Initializing RAG pipeline...
+2025-08-26 15:19:15 root     INFO  - Loading knowledge base
+2025-08-26 15:19:15 root     INFO  - RAG pipeline started successfully
+2025-08-26 15:19:41 root     INFO  - Logging configured successfully
+2025-08-26 15:19:41 root     INFO  - Starting Medical RAG Chatbot
+2025-08-26 15:19:41 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-26 15:19:41 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-26 15:19:41 root     INFO  - Initializing RAG pipeline...
+2025-08-26 15:19:41 root     INFO  - Loading knowledge base
+2025-08-26 15:19:41 root     INFO  - RAG pipeline started successfully
+2025-08-31 22:49:02 root     INFO  - Logging configured successfully
+2025-08-31 22:49:02 root     INFO  - Starting Medical RAG Chatbot
+2025-08-31 22:49:02 root     INFO  - Loading medical documents from ./medical_documents
+2025-08-31 22:49:02 root     INFO  - Loading vectorstore from ./vectorstore
+2025-08-31 22:49:05 root     INFO  - Initializing RAG pipeline...
+2025-08-31 22:49:05 root     INFO  - Loading knowledge base
+2025-08-31 22:49:05 root     INFO  - RAG pipeline started successfully
+2025-08-31 22:49:55 chromadb.telemetry.product.posthog INFO  - Anonymized telemetry enabled. See                     https://docs.trychroma.com/telemetry for more information.
+2025-08-31 22:49:57 sentence_transformers.SentenceTransformer INFO  - Load pretrained SentenceTransformer: sentence-transformers/all-MiniLM-L6-v2
